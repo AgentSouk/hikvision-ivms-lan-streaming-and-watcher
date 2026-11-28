@@ -1,0 +1,4 @@
+streaming/windows/settings.ps1
+ivms-windowed-ref.png
+*.log
+__pycache__/
